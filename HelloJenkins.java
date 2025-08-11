@@ -1,5 +1,6 @@
 public class HelloJenkins {
     public static void main(String[] args) {
-        System.out.println("Hello, Jenkins from GitHub!");
+        System.out.println("Hello Jenkins from GitHub - Test Build!");
+
     }
 }
